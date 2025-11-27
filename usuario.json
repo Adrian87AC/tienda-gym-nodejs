@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "password",
+    "name": "Administrador",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "username": "cliente1",
+    "password": "123456",
+    "name": "Cliente Uno",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "username": "cliente2",
+    "password": "abcdef",
+    "name": "Cliente Dos",
+    "role": "user"
+  }
+]

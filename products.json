@@ -1,0 +1,12 @@
+[
+{"id": "h1", "category": "hombro", "name": "Press Hombro Máquina", "price": 450, "featured": true, "img": "https://via.placeholder.com/300x200?text=Press+Hombro"},
+{"id": "p1", "category": "pecho", "name": "Pectoral Máquinas", "price": 520, "featured": true, "img": "https://via.placeholder.com/300x200?text=Pecho"},
+{"id": "t1", "category": "triceps", "name": "Extensión Tríceps", "price": 210, "featured": false, "img": "https://via.placeholder.com/300x200?text=Triceps"},
+{"id": "b1", "category": "biceps", "name": "Curl Bíceps Máquina", "price": 230, "featured": false, "img": "https://via.placeholder.com/300x200?text=Biceps"},
+{"id": "d1", "category": "dorsales", "name": "Polea Dorsales", "price": 390, "featured": true, "img": "https://via.placeholder.com/300x200?text=Dorsales"},
+{"id": "tr2", "category": "trapecio", "name": "Encogimiento Trapecio", "price": 300, "featured": false, "img": "https://via.placeholder.com/300x200?text=Trapecio"},
+{"id": "l1", "category": "lumbares", "name": "Máquina Lumbar", "price": 280, "featured": false, "img": "https://via.placeholder.com/300x200?text=Lumbares"},
+{"id": "g1", "category": "gemelos", "name": "Elevación Gemelos", "price": 160, "featured": false, "img": "https://via.placeholder.com/300x200?text=Gemelos"},
+{"id": "f1", "category": "femorales", "name": "Curl Femoral", "price": 350, "featured": false, "img": "https://via.placeholder.com/300x200?text=Femorales"},
+{"id": "c1", "category": "cuadriceps", "name": "Prensa Cuádriceps", "price": 600, "featured": true, "img": "https://via.placeholder.com/300x200?text=Cuadriceps"}
+]
